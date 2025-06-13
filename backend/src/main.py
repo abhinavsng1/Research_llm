@@ -1,8 +1,8 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from api.routes import llm
-from api.routes import auth
-from core.database import db_manager
+from .api.routes import llm
+from .api.routes import auth
+from .core.database import db_manager
 from dotenv import load_dotenv
 import logging
 import os

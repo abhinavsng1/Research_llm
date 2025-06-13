@@ -1,13 +1,10 @@
 #!/bin/bash
 
-# Activate virtual environment
-source venv/bin/activate
+# Add the src directory to PYTHONPATH
+export PYTHONPATH=$PYTHONPATH:$(pwd)/src
 
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the server
-uvicorn src.main:app --reload 
+# Run the FastAPI application
+uvicorn src.main:app --reload --host 0.0.0.0 --port 8000
 
 pwd 
 

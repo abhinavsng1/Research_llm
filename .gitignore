@@ -34,6 +34,7 @@ out/
 build/
 .DS_Store
 *.pem
+/frontend/.next/
 
 # Next.js
 .next/
@@ -98,3 +99,5 @@ out/
 .history/
 .temp/
 .tmp/ 
+
+
