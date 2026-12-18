@@ -1,3 +1,11 @@
+import sys
+import os
+from pathlib import Path
+
+# Add the current directory to Python path to allow imports
+current_dir = Path(__file__).parent
+sys.path.insert(0, str(current_dir))
+
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from api.routes import llm
@@ -5,7 +13,6 @@ from api.routes import auth
 from core.database import db_manager
 from dotenv import load_dotenv
 import logging
-import os
 
 # Load environment variables
 load_dotenv()
